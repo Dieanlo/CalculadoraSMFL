@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Compilar Calculadora SFML",
+            "command": "g++",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "C:/Users/lapto/Desktop/main/Projects webs/CalculadoraSMFL/src/*.cpp",
+                "-I\"C:/Users/lapto/Desktop/main/Projects webs/CalculadoraSMFL/include\"",
+                "-L\"C:/Users/lapto/Desktop/main/Projects webs/CalculadoraSMFL/lib\"",
+                "-lsfml-graphics",
+                "-lsfml-window",
+                "-lsfml-system",
+                "-o",
+                "C:/Users/lapto/Desktop/main/Projects webs/CalculadoraSMFL/bin/calculadora.exe"
+            ],
+            "options": {
+                "cwd": "C:/Users/lapto/Desktop/main/Projects webs/CalculadoraSMFL"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "setDefault": true
+            }
+        }
+    ]
+}
